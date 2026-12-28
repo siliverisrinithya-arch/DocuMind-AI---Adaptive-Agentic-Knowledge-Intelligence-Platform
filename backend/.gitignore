@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-1/
+.venv312/
+
+# Secrets
+.env
+.env.*
+
+# Uploaded documents
+uploads/
+backend/uploads/
+
+# Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+# Environment variables
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv312/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Uploaded documents
+backend/uploads/
