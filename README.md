@@ -96,10 +96,52 @@ The React frontend provides a learning workspace with sections for:
 - AI Assistant
 - Quiz Center
 - Analytics
+## 📸 4. Application Screenshots
+
+Explore the interactive frontend of DocuMind AI and its key functionalities.
+
+### 🏠 1. Main Dashboard
+
+The dashboard provides a centralized workspace to access document management, AI assistance, quiz generation, and learning analytics.
+
+![DocuMind AI Dashboard]<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/ff23de20-4983-452d-9937-179bd587e015" />
+
+
+### 📄 2. Document Management
+
+Upload and manage PDF documents to interact with their content through the AI-powered learning platform.
+
+![Document Management]<img width="1908" height="913" alt="image" src="https://github.com/user-attachments/assets/edb2e2e4-3987-418f-ad8b-3db0410103c4" />
+
+
+### 🤖 3. AI Document Assistant
+
+Ask questions about uploaded PDF documents and explore relevant information retrieved from the document.
+
+![AI Document Assistant]<img width="1906" height="920" alt="image" src="https://github.com/user-attachments/assets/ca4475e8-9dc3-4e3b-95e4-86bd7b506a53" />
+
+
+### 📝 4. AI Quiz Center
+
+Generate document-based multiple-choice questions with different difficulty levels and customizable question counts.
+
+![AI Quiz Center]<img width="1917" height="886" alt="image" src="https://github.com/user-attachments/assets/a4510fb0-6ece-474c-9428-641d0707b99b" />
+
+
+### 📊 5. Learning Analytics
+
+View quiz performance and assessment results through the interactive analytics interface.
+
+![Learning Analytics]<img width="1917" height="892" alt="image" src="https://github.com/user-attachments/assets/b3cd7572-9767-4c08-9ad5-eeb0d7062186" />
+<img width="1910" height="917" alt="image" src="https://github.com/user-attachments/assets/1a9e34ad-3a07-48fc-905d-8b28687d83c3" />
+
+
 
 ---
 
-## 🏗️ 4. System Architecture
+---
+
+## 🏗️ 5. System Architecture
 
 ```text
                    USER
@@ -159,7 +201,7 @@ The React frontend provides a learning workspace with sections for:
 
 ---
 
-## 🔄 5. How the Application Works
+## 🔄 6. How the Application Works
 
 ### Step 1: Document Upload
 The user uploads a PDF through the React frontend.
@@ -199,7 +241,7 @@ The frontend displays the quiz results and assessment information.
 
 ---
 
-## 🛠️ 6. Technology Stack
+## 🛠️ 7. Technology Stack
 
 | Category | Technologies |
 |---|---|
@@ -216,7 +258,7 @@ The frontend displays the quiz results and assessment information.
 
 ---
 
-## 📂 7. Project Structure
+## 📂 8. Project Structure
 
 ```text
 DocuMind-AI/
@@ -265,7 +307,7 @@ DocuMind-AI/
 
 ---
 
-## ⚙️ 8. Installation and Setup
+## ⚙️ 9. Installation and Setup
 
 ### Prerequisites
 
@@ -367,7 +409,7 @@ Open the frontend URL in your browser to access DocuMind AI.
 
 ---
 
-## 🔌 9. Backend API Endpoints
+## 🔌 10. Backend API Endpoints
 
 The application exposes the following REST API endpoints:
 
@@ -383,7 +425,7 @@ Interactive API testing is available through FastAPI Swagger UI at `/docs`.
 
 ---
 
-## 🧠 10. Understanding the RAG Pipeline
+## 🧠 11. Understanding the RAG Pipeline
 
 Retrieval-Augmented Generation combines information retrieval with language generation.
 
@@ -423,7 +465,7 @@ Contextual Answer
 
 ---
 
-## 💡 11. Use Cases
+## 💡 12. Use Cases
 
 DocuMind AI can be useful for:
 
@@ -446,7 +488,7 @@ DocuMind AI can be useful for:
 
 ---
 
-## 🔮 12. Future Enhancements
+## 🔮 13. Future Enhancements
 
 The following improvements are planned for future versions:
 
@@ -463,7 +505,7 @@ The following improvements are planned for future versions:
 
 ---
 
-## 🔐 13. Security Considerations
+## 🔐 14. Security Considerations
 
 - API credentials are stored in environment variables.
 - The `.env` file is excluded from version control.
@@ -473,7 +515,7 @@ The following improvements are planned for future versions:
 
 ---
 
-## ⭐ 14. Project Vision
+## ⭐ 15. Project Vision
 
 DocuMind AI aims to transform traditional document-based learning into an intelligent, interactive, and personalized knowledge experience.
 
